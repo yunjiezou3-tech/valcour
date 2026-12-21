@@ -1,0 +1,36 @@
+# Only these project roots belong to the shared working tree.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/DEVELOPMENT.md
+!/images/
+!/game/
+!/blender/
+!/licenses/
+!/source/
+!/tests/
+!/哑钟.app/
+# Keep local-only records and tools out of every branch.
+/历史归档/
+/设计档案/
+/build/
+/.tools/
+.godot/
+.DS_Store
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.blend@
+*.tmp
+*.log
+*.bak
+*.zip
+.env*
+*.pem
+*.p12
+*.key
+export_credentials.cfg
+file[0-9][0-9].cfg*
+/tests/*
+!/tests/*.gd

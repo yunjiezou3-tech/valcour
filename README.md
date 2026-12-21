@@ -15,7 +15,7 @@
 
 ## 第一次玩
 
-1. 点击上方的 **下载 macOS 试玩版**，或在 [最新发布页](https://github.com/yunjiezou3-tech/valcour/releases/latest) 的 **Assets** 下选择 `Valcour-macOS.zip`。GitHub 自动生成的 `Source code` 压缩包只包含本页和图片。
+1. 点击上方的 **下载 macOS 试玩版**，或在 [最新发布页](https://github.com/yunjiezou3-tech/valcour/releases/latest) 的 **Assets** 下选择 `Valcour-macOS.zip`。请选择带有游戏名称的发行包。GitHub 自动生成的源码包可能缺少大型资源。
 2. 双击 ZIP 解压，把 **哑钟.app** 拖进「应用程序」并打开。所有章节都在这一个应用里，无需另装 Godot 或 Blender。
 3. 在目录选中「序章 / 第一章」，按回车选择 **从序章开始**。到章末按回车即可进入下一章。游戏开发中，本次内容到第三章结束。
 
@@ -26,6 +26,10 @@
 此版本使用本机临时签名，尚未经过 Apple 公证。先尝试打开一次。确认文件来自本仓库的 Releases 后，到「系统设置 → 隐私与安全性」查看该应用的提示，选择「仍要打开」，然后按系统提示确认。无需关闭系统安全保护。若系统明确报告文件已损坏或检测到恶意软件，请停止运行并重新核对下载来源。
 
 [Apple 关于打开来自未知开发者的 Mac 应用的说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)
+
+## 从完整工程运行
+
+如果下载的工程根目录中有 `哑钟.app`，可以直接双击运行。使用 Git 管理的完整工程需要安装 Git LFS，首次检出后运行 `git lfs pull`。更新已发布的分支时，先退出游戏，再执行 `git pull --ff-only` 和 `git lfs pull`。章节进度和证物照片仍保存在本机。使用 Godot 运行、构建和测试的步骤见[开发说明](DEVELOPMENT.md)。
 
 ## 调查路线
 
