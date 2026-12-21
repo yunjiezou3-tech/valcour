@@ -4,7 +4,7 @@
 
 **序章至第三章已开放**，预计游玩 30–40 分钟。
 
-**[用 Git 下载与更新](#用-git-下载)**　·　**[直接下载 Mac 试玩版（ZIP，约 324 MB）](https://github.com/yunjiezou3-tech/valcour/releases/latest/download/Valcour-macOS.zip)**　·　[章节进度](#章节进度)　·　[存档与备份](#存档与备份)
+**[用 Git 下载与更新](#用-git-下载)**　·　**[直接下载 Mac 试玩版（ZIP，约 324 MB）](https://github.com/yunjiezou3-tech/valcour/releases/latest/download/Valcour-macOS.zip)**　·　[实机演示](#实机演示)　·　[章节进度](#章节进度)　·　[存档与备份](#存档与备份)
 
 ![《哑钟》的章节目录，门楼的烛光照亮一扇紧闭的木门](images/valcour.jpg)
 
@@ -56,6 +56,12 @@ open "./哑钟.app"
 在目录选中「序章 / 第一章」，按回车选择「从序章开始」。第一章和第二章结束时，按回车直接进入下一章。第三章结束后返回目录。
 
 建议使用耳机、键盘和鼠标。游戏包含黑暗场景、突发声响、短暂闪光，以及涉及火灾与儿童失踪的文字描写。探索时可随时暂停。
+
+## 实机演示
+
+下面是序章与第一章的实机演示（约 1 分 47 秒），包含游戏画面与解谜过程，可能涉及轻微剧透。
+
+https://github.com/user-attachments/assets/287f1f9a-a732-4699-b418-fcc6eebd227a
 
 ## 实机截图
 
